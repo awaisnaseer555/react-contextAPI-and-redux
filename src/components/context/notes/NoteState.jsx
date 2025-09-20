@@ -3,7 +3,8 @@ import NoteContext from "./noteContext";
 const NoteState = ({children}) => {
     const data = {
         name: "Awais Naseer",
-        class: "BSCS"
+        class: "BSCS",
+        
     }
     const [state, setState] = useState(data);
 
